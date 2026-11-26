@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Cadastro de Motores | CentroWEG - SENAI</title>
+    <link rel="stylesheet" href="stylo.cs">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="container">
+            <span class="tag-instituicao">SENAI • CentroWEG</span>
+            <h1>Sistema de Cadastro de Motores</h1>
+            <p class="subtitulo">Documentação técnica do protótipo monolítico desenvolvido em Python</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="card destaque-local">
+            <h2>Contexto do Desenvolvimento</h2>
+            <p>
+                Este projeto foi desenvolvido como atividade prática no <strong>CentroWEG</strong>, unidade educacional do <strong>SENAI</strong> localizada dentro do parque fabril da <strong>WEG</strong>, em <strong>Jaraguá do Sul - SC</strong>.
+            </p>
+            <p>
+                O objetivo da aplicação é simular o gerenciamento de inventário de motores elétricos utilizando lógica de programação estruturada, sem dependência de bancos de dados externos.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Arquitetura e Funcionamento do Código</h2>
+            <p>O script foi construído de forma monolítica (arquivo único) baseando-se em três pilares principais da linguagem Python:</p>
+            
+            <div class="grid-conceitos">
+                <div class="box-conceito">
+                    <h3>Arrays (Listas) e Dicionários</h3>
+                    <p>Uma lista global chamada <code>motores</code> atua como repositório em memória. Cada posição da lista armazena um dicionário contendo os atributos técnicos do equipamento (ID, modelo, fabricante, potência em cv, rotação em RPM e tensão).</p>
+                </div>
+
+                <div class="box-conceito">
+                    <h3>Modularização com Funções</h3>
+                    <p>Cada operação do sistema (CRUD) foi isolada em uma função específica: <code>cadastrar_motor()</code>, <code>listar_motores()</code>, <code>buscar_motor()</code>, <code>atualizar_motor()</code> e <code>remover_motor()</code>, facilitando a leitura e manutenção.</p>
+                </div>
+
+                <div class="box-conceito">
+                    <h3>Validação e Dados de Teste</h3>
+                    <p>O código utiliza blocos <code>try/except</code> para evitar falhas caso o usuário digite texto em campos numéricos, além de contar com a função <code>popular_dados_teste()</code> para pré-carregar modelos reais da linha W22.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Estrutura de Dados Utilizada</h2>
+            <p>Exemplo de como cada motor é estruturado dentro da memória do programa:</p>
+            <pre><code>motor = {
+    "id": 1,
+    "modelo": "W22 IR3",
+    "fabricante": "WEG",
+    "potencia_cv": 10.0,
+    "rotacao_rpm": 1750,
+    "tensao": "220/380V"
+}</code></pre>
+        </section>
+
+        <section class="card">
+            <h2>Menu de Operações (CRUD)</h2>
+            <table class="tabela-funcoes">
+                <thead>
+                    <tr>
+                        <th>Opção</th>
+                        <th>Função Python</th>
+                        <th>Descrição da Ação</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1</strong></td>
+                        <td><code>cadastrar_motor()</code></td>
+                        <td>Coleta os dados via terminal, valida números e adiciona um novo dicionário à lista.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>2</strong></td>
+                        <td><code>listar_motores()</code></td>
+                        <td>Percorre o array e exibe todos os registros formatados em colunas.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>3</strong></td>
+                        <td><code>buscar_motor()</code></td>
+                        <td>Filtra os equipamentos por ID exato ou por trecho do modelo/fabricante.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>4</strong></td>
+                        <td><code>atualizar_motor()</code></td>
+                        <td>Localiza o motor pelo ID e permite alterar apenas os campos desejados.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>5</strong></td>
+                        <td><code>remover_motor()</code></td>
+                        <td>Localiza o índice no array e exclui o registro da memória utilizando <code>.pop()</code>.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>Desenvolvido no <strong>CentroWEG / SENAI</strong> — Jaraguá do Sul, Santa Catarina</p>
+        </div>
+    </footer>
+
+</body>
+</html>

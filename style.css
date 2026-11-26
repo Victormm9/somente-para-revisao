@@ -1,0 +1,181 @@
+/* Paleta de Cores Institucional WEG */
+:root {
+    --weg-azul-principal: #00579D;
+    --weg-azul-escuro: #003B6F;
+    --weg-azul-claro: #007AC3;
+    --weg-fundo: #F2F5F8;
+    --weg-branco: #FFFFFF;
+    --weg-texto: #222B35;
+    --weg-texto-suave: #5A6877;
+    --weg-borda: #D5DFE8;
+    --weg-codigo-bg: #1B2430;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--weg-fundo);
+    color: var(--weg-texto);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background: linear-gradient(135deg, var(--weg-azul-escuro) 0%, var(--weg-azul-principal) 100%);
+    color: var(--weg-branco);
+    padding: 48px 0;
+    border-bottom: 5px solid var(--weg-azul-claro);
+    margin-bottom: 32px;
+}
+
+.tag-instituicao {
+    display: inline-block;
+    background-color: var(--weg-azul-claro);
+    color: var(--weg-branco);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.cabecalho h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Cards de Conteúdo */
+.card {
+    background-color: var(--weg-branco);
+    border: 1px solid var(--weg-borda);
+    border-radius: 8px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 6px rgba(0, 59, 111, 0.06);
+}
+
+.destaque-local {
+    border-left: 6px solid var(--weg-azul-principal);
+}
+
+.card h2 {
+    color: var(--weg-azul-escuro);
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--weg-fundo);
+}
+
+.card p {
+    margin-bottom: 12px;
+}
+
+/* Grid de Conceitos */
+.grid-conceitos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+    margin-top: 16px;
+}
+
+.box-conceito {
+    background-color: var(--weg-fundo);
+    border: 1px solid var(--weg-borda);
+    border-radius: 6px;
+    padding: 18px;
+}
+
+.box-conceito h3 {
+    color: var(--weg-azul-principal);
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.box-conceito p {
+    font-size: 0.95rem;
+    color: var(--weg-texto-suave);
+    margin-bottom: 0;
+}
+
+/* Blocos de Código */
+code {
+    font-family: 'Consolas', 'Courier New', monospace;
+    background-color: #E6EEF5;
+    color: var(--weg-azul-escuro);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+pre {
+    background-color: var(--weg-codigo-bg);
+    color: #E2E8F0;
+    padding: 18px;
+    border-radius: 6px;
+    overflow-x: auto;
+    border-left: 4px solid var(--weg-azul-claro);
+}
+
+pre code {
+    background-color: transparent;
+    color: inherit;
+    padding: 0;
+    font-size: 0.95rem;
+}
+
+/* Tabela de Funções */
+.tabela-funcoes {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+.tabela-funcoes th,
+.tabela-funcoes td {
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--weg-borda);
+}
+
+.tabela-funcoes th {
+    background-color: var(--weg-azul-principal);
+    color: var(--weg-branco);
+    font-weight: 600;
+}
+
+.tabela-funcoes tr:nth-child(even) {
+    background-color: #F8FAFC;
+}
+
+.tabela-funcoes tr:hover {
+    background-color: #EBF3FA;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: var(--weg-azul-escuro);
+    color: var(--weg-branco);
+    text-align: center;
+    padding: 24px 0;
+    margin-top: 40px;
+    font-size: 0.95rem;
+}
